@@ -15,3 +15,4 @@
     - Activities use colors
     - Student Activities overall is blue
   - Filtering system (days, specific activities, etc.)
+  - "Add to calendar" option
