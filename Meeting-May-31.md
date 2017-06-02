@@ -8,8 +8,8 @@
 ## Things to do
   - Categorize activities
     - New areas
-    - associations
-    - wellness
+      - associations
+      - wellness
   - TODAY, what is happening today. "Current, but not overwhelmed."
   - Express interested / favorite / upvote activities
   - Color coding, fonts, etc. 
