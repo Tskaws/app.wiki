@@ -4,6 +4,7 @@
 ## Issues
   - Publicity is understaffed and outdated.
   - Comments are probably futile
+  -  No branding
 ## Things to do
   - Categorize activities
     - New areas
